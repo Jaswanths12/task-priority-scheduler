@@ -1,0 +1,55 @@
+{
+    "next_id": 9,
+    "pending": [
+        {
+            "id": 7,
+            "desc": "Apply to 5 companies",
+            "pri": 2,
+            "due": "2025-03-05"
+        },
+        {
+            "id": 3,
+            "desc": "Apply to 5 companies",
+            "pri": 2,
+            "due": "2025-03-05"
+        },
+        {
+            "id": 4,
+            "desc": "Watch NeetCode DP playlist",
+            "pri": 6,
+            "due": null
+        },
+        {
+            "id": 2,
+            "desc": "Revise Two Sum & Sliding Window",
+            "pri": 3,
+            "due": null
+        },
+        {
+            "id": 6,
+            "desc": "Revise Two Sum & Sliding Window",
+            "pri": 3,
+            "due": null
+        },
+        {
+            "id": 8,
+            "desc": "Watch NeetCode DP playlist",
+            "pri": 6,
+            "due": null
+        }
+    ],
+    "completed": [
+        {
+            "id": 1,
+            "desc": "Finish DSA project documentation",
+            "pri": 1,
+            "due": "2025-03-10"
+        },
+        {
+            "id": 5,
+            "desc": "Finish DSA project documentation",
+            "pri": 1,
+            "due": "2025-03-10"
+        }
+    ]
+}
